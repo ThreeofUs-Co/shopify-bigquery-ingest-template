@@ -1,0 +1,3 @@
+# One line per client the daily job runs for. Written by cloud/add_client.sh - no secrets in here.
+# name domain dataset auth(token|app)
+demo demo-store.myshopify.com demo_bronze token

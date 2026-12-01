@@ -1,0 +1,11 @@
+# Never ship credentials or local junk to Google Cloud
+.env
+secrets/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+*.zip
+tests/

@@ -1,0 +1,7 @@
+# Only what the pipeline needs (Jupyter/ipython extras removed to keep the cloud image small)
+ShopifyAPI==12.7.0
+google-cloud-bigquery==3.31.0
+db-dtypes==1.4.2
+pandas==2.2.3
+pyarrow==19.0.1
+python-dotenv==1.1.0

@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+.env
+*.pyc
+secrets/*.json
+*.json
+.DS_Store
+*.zip
+
+# Credentials: never commit
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials/
+.df-credentials.json
